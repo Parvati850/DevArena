@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile - DevArena</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <nav class="rpg-navbar d-flex justify-content-between align-items-center">
+        <h3 class="rpg-title m-0"><i class="bi bi-gem crystal-effect"></i> DevArena</h3>
+        <a href="/map" class="rpg-btn text-decoration-none">Return to Map</a>
+    </nav>
+    
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="rpg-container">
+                    <div class="text-center mb-4">
+                        <img src="https://api.dicebear.com/7.x/bottts/svg?seed=logic&backgroundColor=50c878" alt="Avatar" class="rounded-circle border border-warning" width="150">
+                        <h2 class="rpg-title mt-3" th:text="${user != null ? user.username : 'Seeker'}">Player</h2>
+                        <span class="badge bg-secondary">Rank: Initiate</span>
+                    </div>
+
+                    <h4 class="rpg-title border-bottom border-warning pb-2"><i class="bi bi-bar-chart"></i> Stats</h4>
+                    <p><strong>Total XP:</strong> <span class="text-success" th:text="${user != null ? '0 (Pending Sync)' : '500'}">0</span></p>
+                    <p><strong>Current Domain:</strong> Gurukul of Logic</p>
+                    <div class="rpg-progress mb-4">
+                        <div class="rpg-progress-bar" style="width: 25%;"></div>
+                    </div>
+
+                    <div class="text-center mt-5">
+                        <a href="/inventory" class="rpg-btn"><i class="bi bi-backpack"></i> Open Inventory</a>
+                        <a href="/wisdom-scroll" class="rpg-btn"><i class="bi bi-scroll"></i> View Scrolls</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

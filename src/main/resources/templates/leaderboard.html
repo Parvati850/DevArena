@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Leaderboard - DevArena</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <nav class="rpg-navbar d-flex justify-content-between align-items-center">
+        <h3 class="rpg-title m-0"><i class="bi bi-bar-chart-steps crystal-effect"></i> Grand Leaderboard</h3>
+        <a href="/map" class="rpg-btn text-decoration-none">Return</a>
+    </nav>
+    
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="rpg-container">
+                    <table class="table table-dark table-hover text-center" style="background: transparent;">
+                        <thead>
+                            <tr style="color: var(--saffron-gold);">
+                                <th>Rank</th>
+                                <th>Seeker</th>
+                                <th>Level</th>
+                                <th>Total XP</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><i class="bi bi-trophy-fill text-warning fs-4"></i></td>
+                                <td><strong>ShadowCoder</strong></td>
+                                <td>NullX Citadel</td>
+                                <td>8500 XP</td>
+                            </tr>
+                            <tr>
+                                <td><i class="bi bi-award-fill text-secondary fs-4"></i></td>
+                                <td><strong>ByteKnight</strong></td>
+                                <td>Saraswati Streams</td>
+                                <td>4200 XP</td>
+                            </tr>
+                            <tr>
+                                <td><i class="bi bi-award text-danger fs-4"></i></td>
+                                <td><strong>LogicLord</strong></td>
+                                <td>Nalanda Labyrinth</td>
+                                <td>1500 XP</td>
+                            </tr>
+                            <tr class="table-active border-warning" style="--bs-table-bg-type: rgba(255,153,51,0.1);">
+                                <td>4</td>
+                                <td><strong>You</strong></td>
+                                <td>Gurukul of Logic</td>
+                                <td>0 XP</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

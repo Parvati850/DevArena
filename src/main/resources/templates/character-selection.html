@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Character Selection - DevArena</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <nav class="rpg-navbar d-flex justify-content-between align-items-center">
+        <h3 class="rpg-title m-0"><i class="bi bi-gem crystal-effect"></i> DevArena</h3>
+        <a href="/logout" class="rpg-nav-link text-decoration-none"><i class="bi bi-box-arrow-right"></i> Leave Realm</a>
+    </nav>
+    
+    <div class="container mt-5 text-center">
+        <h2 class="rpg-title mb-5">Choose Your Discipline</h2>
+        
+        <div class="row">
+            <div class="col-md-4">
+                <div class="rpg-card p-4 text-center">
+                    <img src="https://api.dicebear.com/7.x/bottts/svg?seed=logic&backgroundColor=50c878" alt="Logic Avatar" class="rounded-circle mb-3 border border-3 border-success" width="100">
+                    <h4 class="rpg-title">The Logician</h4>
+                    <p>Master of conditions and precise control flows.</p>
+                    <a href="/map" class="rpg-btn w-100">Select</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="rpg-card p-4 text-center">
+                    <img src="https://api.dicebear.com/7.x/bottts/svg?seed=data&backgroundColor=ff9933" alt="Data Avatar" class="rounded-circle mb-3 border border-3 border-warning" width="100">
+                    <h4 class="rpg-title">The Data Architect</h4>
+                    <p>Wielder of collections and complex state.</p>
+                    <a href="/map" class="rpg-btn w-100">Select</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="rpg-card p-4 text-center">
+                    <img src="https://api.dicebear.com/7.x/bottts/svg?seed=stream&backgroundColor=6a0dad" alt="Stream Avatar" class="rounded-circle mb-3 border border-3" style="border-color: var(--crystal-purple) !important;" width="100">
+                    <h4 class="rpg-title">The Stream Weaver</h4>
+                    <p>Manipulator of parallel realities and lambdas.</p>
+                    <a href="/map" class="rpg-btn w-100">Select</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

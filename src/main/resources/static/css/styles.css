@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+
+:root {
+    --royal-blue: #0b1d3a;
+    --saffron-gold: #ff9933;
+    --emerald-green: #50c878;
+    --crystal-purple: #6a0dad;
+    --white: #ffffff;
+    --dark-bg: #050a13;
+    --panel-bg: rgba(11, 29, 58, 0.85);
+    --text-primary: #e0e6ed;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-primary);
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-image: radial-gradient(circle at 50% 50%, #0b1d3a 0%, #050a13 100%);
+    background-attachment: fixed;
+}
+
+h1, h2, h3, h4, h5, h6, .rpg-title {
+    font-family: 'Cinzel', serif;
+    color: var(--saffron-gold);
+    text-shadow: 0 0 10px rgba(255, 153, 51, 0.5);
+}
+
+.rpg-container {
+    background: var(--panel-bg);
+    border: 2px solid var(--saffron-gold);
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 153, 51, 0.2), inset 0 0 10px rgba(0,0,0,0.8);
+    padding: 2rem;
+    position: relative;
+    backdrop-filter: blur(5px);
+}
+
+.rpg-container::before {
+    content: '';
+    position: absolute;
+    top: -5px; left: -5px; right: -5px; bottom: -5px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    pointer-events: none;
+}
+
+.rpg-btn {
+    background: linear-gradient(45deg, #8b5a2b, #d4af37);
+    color: var(--white);
+    font-family: 'Cinzel', serif;
+    font-weight: bold;
+    border: 1px solid #ffe4b5;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.rpg-btn:hover {
+    background: linear-gradient(45deg, #d4af37, #8b5a2b);
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px var(--saffron-gold);
+    color: var(--white);
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.crystal-effect {
+    animation: float 4s ease-in-out infinite;
+    filter: drop-shadow(0 0 20px var(--crystal-purple));
+}
+
+@keyframes glowPulse {
+    0% { box-shadow: 0 0 10px var(--emerald-green); }
+    50% { box-shadow: 0 0 25px var(--emerald-green); }
+    100% { box-shadow: 0 0 10px var(--emerald-green); }
+}
+
+.success-glow {
+    animation: glowPulse 2s infinite;
+}
+
+.rpg-navbar {
+    background: rgba(5, 10, 19, 0.9);
+    border-bottom: 2px solid var(--crystal-purple);
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 10px rgba(106, 13, 173, 0.4);
+}
+
+.rpg-nav-link {
+    color: var(--white) !important;
+    font-family: 'Cinzel', serif;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+
+.rpg-nav-link:hover {
+    color: var(--saffron-gold) !important;
+    text-shadow: 0 0 10px var(--saffron-gold);
+}
+
+.rpg-input {
+    background: rgba(0, 0, 0, 0.5) !important;
+    border: 1px solid var(--saffron-gold) !important;
+    color: var(--white) !important;
+    border-radius: 5px;
+    padding: 10px;
+}
+.rpg-input:focus {
+    background: rgba(0, 0, 0, 0.8) !important;
+    border-color: var(--crystal-purple) !important;
+    box-shadow: 0 0 10px var(--crystal-purple) !important;
+    color: var(--white) !important;
+    outline: none;
+}
+
+.wisdom-scroll-container {
+    background: #f4d03f;
+    color: #3e2723;
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.8);
+    border: 5px solid #5d4037;
+    position: relative;
+    max-width: 600px;
+    margin: auto;
+    font-family: 'Cinzel', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    background-image: linear-gradient(to right, #e8c678, #f4d03f, #e8c678);
+}
+
+.rpg-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    transition: 0.3s;
+    backdrop-filter: blur(3px);
+}
+.rpg-card:hover {
+    border-color: var(--crystal-purple);
+    box-shadow: 0 0 15px var(--crystal-purple);
+    transform: scale(1.02);
+}
+
+.rpg-progress {
+    height: 20px;
+    background: #000;
+    border: 1px solid var(--saffron-gold);
+    border-radius: 10px;
+    overflow: hidden;
+}
+.rpg-progress-bar {
+    background: linear-gradient(90deg, var(--emerald-green), #a8ff78);
+    height: 100%;
+    transition: width 0.5s ease;
+    box-shadow: 0 0 10px var(--emerald-green);
+}
